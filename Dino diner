@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF -8">
+    <meta name="viewport" content="width=device-width, initail-scale=1.0">
+    <title>Dino Diner</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff8f0;
+        }
+
+        header {
+            text-align: center;
+            background-color: #ffcc99;
+            padding: 20px;
+        }
+
+        #header-img {
+            width: 120px;
+            border-radius: 50%;
+        }
+
+        nav {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ff6600;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+      margin-bottom: 40px;
+    }
+
+    article {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 20px;
+      background-color: white;
+    }
+
+    article img {
+      width: 100%;
+      max-width: 300px;
+      display: block;
+      margin-bottom: 10px;
+      border-radius: 8px;
+    }
+
+    form label {
+      display: block;
+      margin: 8px 0 4px;
+    }
+
+    form input, form textarea {
+      margin-bottom: 12px;
+      padding: 6px;
+      width: 100%;
+      max-width: 300px;
+    }
+
+    form input[type="submit"] {
+      width: auto;
+      background-color: #ff6600;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+    }
+
+    form input[type="submit"]:hover {
+      background-color: #e65c00;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #ffcc99;
+      padding: 10px;
+      margin-top: 20px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <img scr="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7dXi607nxlQ9l9AjiX0oi8IaxoDX9EACMaw&s" id="header-img" alt="Dino Diner Logo">
+        <h1>Dino Diner</h1>
+        <nav>
+            <a href="#menu">Menu</a>
+            <a href="#order-form">Place your order</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="menu">
+            <h2>Menu</h2>
+            
+            <article>
+                <img scr="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnYWR6D0tDtoWgka-vbpXY8ooYF-NRvTeo0Q&s" alt="Burger">
+                <h3>Velociraptor Burger</h3>
+                <p>Juicy double patty with onions and cheese. <i>P150.00</i></p>
+            </article>
+
+            <article>
+                <img scr="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9Cjo45icDE3gXtSgd3PVzhohX2pVOmHEoRg&s" alt="Tyranna Pizza">
+                <h3>Tyranna Pizza</h3>
+                <p>All meat pizza with stuffed crust. <i>P 300.00</i></p>
+            </article>
+
+            <article>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsf0E9FWP1pG7U04a3E7PCm4i3b1u4IpdbZA&s" alt="Mammoth shit">
+                <h3>Mammoth shit</h3>
+                <P>This is matcha from Mammoth Shit. <i>P30000.00</i></P>
+            </article>
+        </section>
+
+        <section id="order-form">
+            <h2>Place Your Order</h2>
+            <form>
+                <label for="burger-qty">Velociraptor Burger Quantity:</label>
+                <input type="number" id="burger-qty" name="burger-qty" min="0" max="0">
+
+                <label for="pizza-qty">Tyranna Pizza Quantity:</label>
+                <input type="number" id="pizza-qty" name="pizza-qty" min="0" max="0">
+
+                <label for="match-qty">Mammoth Shit Quantity:</label>
+                <input type="number" id="match-qty" name="match-qty" min="0" max="0">
+
+                <p><strong>Add-ons:</strong></p>
+        <label><input type="checkbox" name="addons" value="extra-cheese"> Extra Cheese</label>
+        <label><input type="checkbox" name="addons" value="bacon"> Crispy Bacon</label>
+        <label><input type="checkbox" name="addons" value="fries"> Large Fries</label>
+
+        <p><strong>Choose a side:</strong></p>
+        <label><input type="radio" name="side" value="salad"> Side Salad</label>
+        <label><input type="radio" name="side" value="fries"> French Fries</label>
+        <label><input type="radio" name="side" value="none" checked> None</label>
+
+        <label for="special-requests">Special Requests:</label>
+        <textarea id="special-requests" name="special-requests" rows="4" placeholder="Enter any special instructions..."></textarea>
+
+        <input type="submit" value="Go To checkout">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made by Stephen_Alorro with the help of "Jarvis"</p>
+    </footer>
+</body>
+</html>
